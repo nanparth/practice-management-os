@@ -1,0 +1,12 @@
+# Build outputs and scratch (publish workbooks and the guide PDF as GitHub Release files)
+/out/
+/scratch/
+/dist/
+__pycache__/
+*.pyc
+~$*
+# run logs and the workbook copies the real-Excel scripts make
+Build/guide/xl_all/log*.txt
+Build/guide/xl_all/*.xlsx
+Build/guide/m3g/
+Build/guide/m4/

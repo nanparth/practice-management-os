@@ -1,0 +1,1147 @@
+{
+ "s5-today": {
+  "book": "s",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B12:M16",
+   "B18:M19",
+   "B19:M19",
+   "B4:I10",
+   "I2:M2",
+   "J4:M9"
+  ],
+  "views": [
+   "today"
+  ],
+  "used_in": [
+   "Every day: Evening: type evening",
+   "Practice 14: Applying a text update",
+   "Practice 1: Your first session",
+   "Practice 2: Morning",
+   "Practice 8: The Growth page",
+   "Reading the pages: Today: your home page",
+   "Set up: Copy the start line into Copilot",
+   "Set up: Open the workbook from OneDrive, then open Copilot"
+  ]
+ },
+ "s5-today-hard": {
+  "book": "s",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A32",
+  "hide": null,
+  "ranges": [
+   "B33:J33",
+   "B43:M51",
+   "K33:L33",
+   "M35:N36"
+  ],
+  "views": [
+   "today-hard"
+  ],
+  "used_in": [
+   "Reading the pages: Lists are windows: small arrows turn the page"
+  ]
+ },
+ "s5-today-coming": {
+  "book": "s",
+  "sheet": "Today",
+  "zoom": 70,
+  "top": "A53",
+  "hide": null,
+  "ranges": [
+   "B54:J54",
+   "B64:M71",
+   "M54:N54"
+  ],
+  "views": [
+   "today-coming"
+  ],
+  "used_in": [
+   "Reading the pages: Coming up: three tiles"
+  ]
+ },
+ "s5-today-day": {
+  "book": "s",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A22",
+  "hide": null,
+  "ranges": [],
+  "views": [
+   "today-day"
+  ],
+  "used_in": [
+   "Every day: Morning: type morning"
+  ]
+ },
+ "s5-settings-notes": {
+  "book": "s",
+  "sheet": "Settings",
+  "zoom": 80,
+  "top": "A24",
+  "hide": null,
+  "ranges": [
+   "A31:B35"
+  ],
+  "views": [
+   "settings-notes"
+  ],
+  "used_in": [
+   "Set up: House notes: your standing preferences"
+  ]
+ },
+ "s5-deadlines": {
+  "book": "s",
+  "sheet": "Key Dates",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B5:C6",
+   "B8:M22",
+   "D5:E6",
+   "F5:G6",
+   "H5:I6",
+   "J5:K6",
+   "L5:M6"
+  ],
+  "views": [
+   "deadlines"
+  ],
+  "used_in": [
+   "Reading the pages: Key Dates: every hard date on every file"
+  ]
+ },
+ "s5-deadlines-low": {
+  "book": "s",
+  "sheet": "Key Dates",
+  "zoom": 65,
+  "top": "A24",
+  "hide": null,
+  "ranges": [
+   "B24:M32",
+   "B34:M42",
+   "B44:M51"
+  ],
+  "views": [
+   "deadlines-low"
+  ],
+  "used_in": [
+   "Reading the pages: Key Dates, lower down",
+   "Transactional and advisory work: On Key Dates beside the court dates"
+  ]
+ },
+ "s5-fileview": {
+  "book": "s",
+  "sheet": "File view",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B14:M24",
+   "B4:G4",
+   "B5:M12"
+  ],
+  "views": [
+   "fileview"
+  ],
+  "used_in": [
+   "Every day: Fridays: type friday",
+   "Practice 0: Friday",
+   "Reading the pages: File view: everything on one file"
+  ]
+ },
+ "s5-fileview-low": {
+  "book": "s",
+  "sheet": "File view",
+  "zoom": 65,
+  "top": "A26",
+  "hide": null,
+  "ranges": [
+   "B26:M34",
+   "B36:M44",
+   "B46:M54"
+  ],
+  "views": [
+   "fileview-low"
+  ],
+  "used_in": [
+   "Reading the pages: File view, lower down"
+  ]
+ },
+ "s5-year": {
+  "book": "s",
+  "sheet": "Year",
+  "zoom": 75,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B20:H26",
+   "B4:H18"
+  ],
+  "views": [
+   "year"
+  ],
+  "used_in": [
+   "Reading the pages: Year: hours by month"
+  ]
+ },
+ "s5-growth": {
+  "book": "s",
+  "sheet": "Growth",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B10:G18",
+   "B20:G23",
+   "B25:M29",
+   "B4:M8",
+   "I10:M23"
+  ],
+  "views": [
+   "growth"
+  ],
+  "used_in": [
+   "Practice 8: The Growth page",
+   "Reading the pages: Growth: review, wins, training, activities",
+   "Reading the pages: Log a win, in a sentence"
+  ]
+ },
+ "s5-growth-low": {
+  "book": "s",
+  "sheet": "Growth",
+  "zoom": 80,
+  "top": "A31",
+  "hide": null,
+  "ranges": [],
+  "views": [
+   "growth-low"
+  ],
+  "used_in": []
+ },
+ "s5-settings": {
+  "book": "s",
+  "sheet": "Settings",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [],
+  "views": [
+   "settings"
+  ],
+  "used_in": []
+ },
+ "s5-settings-cats": {
+  "book": "s",
+  "sheet": "Settings",
+  "zoom": 100,
+  "top": "A51",
+  "hide": null,
+  "ranges": [
+   "A53:D61",
+   "A54:D54"
+  ],
+  "views": [
+   "settings-cats"
+  ],
+  "used_in": [
+   "Time: What counts toward target"
+  ]
+ },
+ "s5-files": {
+  "book": "s",
+  "sheet": "Files",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A5:H5"
+  ],
+  "views": [
+   "files"
+  ],
+  "used_in": [
+   "Transactional and advisory work: A transactional file is a file like any other"
+  ]
+ },
+ "s5-tasks": {
+  "book": "s",
+  "sheet": "Tasks",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A10:L10",
+   "A10:L11",
+   "A11:L11",
+   "A12:L12",
+   "A2:L12",
+   "A5:L5",
+   "A8:L8"
+  ],
+  "views": [
+   "tasks"
+  ],
+  "used_in": [
+   "Every day: Approve a plan: apply, or a plain yes",
+   "Every day: During the day: just say what happened",
+   "Practice 3: Approving a plan: apply or yes",
+   "Practice 4: Say what happened",
+   "Reading the pages: The tables: where the rows live",
+   "Transactional and advisory work: Closings and contract deadlines are key dates"
+  ]
+ },
+ "s5-timelog": {
+  "book": "s",
+  "sheet": "TimeLog",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A10:K10"
+  ],
+  "views": [
+   "timelog"
+  ],
+  "used_in": [
+   "Practice 0: Time by screenshot",
+   "Practice 9: Time from an Intapp report",
+   "Time: A screenshot: one day",
+   "Time: Type time"
+  ]
+ },
+ "s5-today-morning": {
+  "book": "day",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A22",
+  "hide": null,
+  "ranges": [
+   "B23:M30"
+  ],
+  "views": [
+   "today-morning"
+  ],
+  "used_in": [
+   "Every day: Morning: type morning",
+   "Practice 0: Evening",
+   "Practice 2: Morning"
+  ]
+ },
+ "s5-tasks-note": {
+  "book": "day",
+  "sheet": "Tasks",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A13:L13"
+  ],
+  "views": [
+   "tasks-note"
+  ],
+  "used_in": [
+   "Every day: A filing deadline or court date: reply confirm, not apply",
+   "Every day: During the day: just say what happened",
+   "Practice 4: Say what happened",
+   "Practice 5: A filing deadline and Key dates"
+  ]
+ },
+ "s5-tasks-filing": {
+  "book": "day",
+  "sheet": "Tasks",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A14:L14",
+   "A14:L15",
+   "A15:L15"
+  ],
+  "views": [
+   "tasks-filing"
+  ],
+  "used_in": [
+   "Every day: A filing deadline or court date: reply confirm, not apply",
+   "Every day: Something wrong? Type undo",
+   "Practice 0: Undo",
+   "Practice 5: A filing deadline and Key dates"
+  ]
+ },
+ "s5-today-filing": {
+  "book": "day",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A32",
+  "hide": null,
+  "ranges": [
+   "B32:M41",
+   "B33:J33",
+   "B33:M33",
+   "B36:M36",
+   "B41:M41",
+   "K33:L33",
+   "M35:N36"
+  ],
+  "views": [
+   "today-filing"
+  ],
+  "used_in": [
+   "Every day: Key dates on Today: every hard date, six at a time",
+   "Practice 5: A filing deadline and Key dates",
+   "Practice 6: The Key Dates page",
+   "Practice 7: Lists, arrows and tiles"
+  ]
+ },
+ "s5-today-filing-p2": {
+  "book": "day",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A32",
+  "hide": null,
+  "ranges": [
+   "B33:M33",
+   "M35:N36"
+  ],
+  "views": [
+   "today-filing-p2"
+  ],
+  "used_in": [
+   "Practice 5: A filing deadline and Key dates",
+   "Practice 7: Lists, arrows and tiles"
+  ]
+ },
+ "s5-today-tile1": {
+  "book": "day",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A53",
+  "hide": null,
+  "ranges": [
+   "B54:J54",
+   "M54:N54"
+  ],
+  "views": [
+   "today-tile1"
+  ],
+  "used_in": [
+   "Practice 7: Lists, arrows and tiles"
+  ]
+ },
+ "s5-today-tile2": {
+  "book": "day",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A53",
+  "hide": null,
+  "ranges": [
+   "B54:J54",
+   "M54:N54"
+  ],
+  "views": [
+   "today-tile2"
+  ],
+  "used_in": [
+   "Practice 7: Lists, arrows and tiles"
+  ]
+ },
+ "s5-today-tile3": {
+  "book": "day",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A53",
+  "hide": null,
+  "ranges": [
+   "B54:J54",
+   "M54:N54"
+  ],
+  "views": [
+   "today-tile3"
+  ],
+  "used_in": [
+   "Practice 7: Lists, arrows and tiles"
+  ]
+ },
+ "s5-deadlines-filing": {
+  "book": "day",
+  "sheet": "Key Dates",
+  "zoom": 80,
+  "top": "A5",
+  "hide": null,
+  "ranges": [
+   "B18:M18",
+   "B4:M6",
+   "B8:M22",
+   "J5:K6"
+  ],
+  "views": [
+   "deadlines-filing"
+  ],
+  "used_in": [
+   "Every day: NOT DOCKETED stays until you docket it",
+   "Practice 6: The Key Dates page"
+  ]
+ },
+ "s5-deadlines-docketed": {
+  "book": "day",
+  "sheet": "Key Dates",
+  "zoom": 80,
+  "top": "A5",
+  "hide": null,
+  "ranges": [
+   "B18:M18",
+   "J5:K6"
+  ],
+  "views": [
+   "deadlines-docketed"
+  ],
+  "used_in": [
+   "Every day: NOT DOCKETED stays until you docket it",
+   "Practice 6: The Key Dates page"
+  ]
+ },
+ "s5-growth-win": {
+  "book": "day",
+  "sheet": "Growth",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "E5:G7",
+   "I12:M12"
+  ],
+  "views": [
+   "growth-win"
+  ],
+  "used_in": [
+   "Practice 8: The Growth page",
+   "Reading the pages: Log a win, in a sentence"
+  ]
+ },
+ "s5-growth-win-low": {
+  "book": "day",
+  "sheet": "Growth",
+  "zoom": 80,
+  "top": "A31",
+  "hide": null,
+  "ranges": [
+   "B31:M39",
+   "F33:G37"
+  ],
+  "views": [
+   "growth-win-low"
+  ],
+  "used_in": [
+   "Reading the pages: Growth, lower down: who it came from"
+  ]
+ },
+ "s5-timelog-time": {
+  "book": "day",
+  "sheet": "TimeLog",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A11:K16",
+   "A12:K12",
+   "A13:K13"
+  ],
+  "views": [
+   "timelog-time"
+  ],
+  "used_in": [
+   "Practice 9: Time from an Intapp report",
+   "Time: Narratives are copied exactly, typos included",
+   "Time: Type time"
+  ]
+ },
+ "s5-timecheck": {
+  "book": "day",
+  "sheet": "TimeCheck",
+  "zoom": 100,
+  "top": "A60",
+  "hide": null,
+  "ranges": [
+   "A67:F68"
+  ],
+  "views": [
+   "timecheck"
+  ],
+  "used_in": [
+   "Practice 9: Time from an Intapp report",
+   "Time: Read the check: MATCH or DIFF"
+  ]
+ },
+ "s5-settings-map": {
+  "book": "day",
+  "sheet": "Settings",
+  "zoom": 100,
+  "top": "A66",
+  "hide": null,
+  "ranges": [
+   "A71:C74",
+   "A74:C74"
+  ],
+  "views": [
+   "settings-map"
+  ],
+  "used_in": [
+   "Time: Activity codes are mapped once"
+  ]
+ },
+ "s5-setup-today-before": {
+  "book": "setup",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [],
+  "views": [
+   "clean-today"
+  ],
+  "used_in": [
+   "Set up: Load this year's hours"
+  ]
+ },
+ "s5-setup-settings-before": {
+  "book": "setup",
+  "sheet": "Settings",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [],
+  "views": [
+   "clean-settings"
+  ],
+  "used_in": [
+   "Practice 10: Set up from nothing",
+   "Set up: Type setup 1: your settings"
+  ]
+ },
+ "s5-setup-files-before": {
+  "book": "setup",
+  "sheet": "Files",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [],
+  "views": [
+   "clean-files"
+  ],
+  "used_in": [
+   "Practice 10: Set up from nothing",
+   "Set up: Type setup 2: your files"
+  ]
+ },
+ "s5-setup-settings-after": {
+  "book": "setup",
+  "sheet": "Settings",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A5:B8"
+  ],
+  "views": [
+   "setup1-settings"
+  ],
+  "used_in": [
+   "Practice 10: Set up from nothing",
+   "Set up: Type setup 1: your settings"
+  ]
+ },
+ "s5-setup-files-after": {
+  "book": "setup",
+  "sheet": "Files",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A3:I4"
+  ],
+  "views": [
+   "setup2-files"
+  ],
+  "used_in": [
+   "Practice 10: Set up from nothing",
+   "Set up: Type setup 2: your files"
+  ]
+ },
+ "s5-setup-timelog-after": {
+  "book": "setup",
+  "sheet": "TimeLog",
+  "zoom": 70,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A2:K9"
+  ],
+  "views": [
+   "setup-timelog"
+  ],
+  "used_in": [
+   "Practice 10: Set up from nothing"
+  ]
+ },
+ "s5-setup-today-after": {
+  "book": "setup",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B4:I10",
+   "B4:M10",
+   "J4:M9"
+  ],
+  "views": [
+   "setup-today"
+  ],
+  "used_in": [
+   "Practice 10: Set up from nothing",
+   "Set up: Load this year's hours"
+  ]
+ },
+ "s5-ye-old-prepare": {
+  "book": "oldye",
+  "sheet": "Rollover",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B10:E10",
+   "B11:E11",
+   "B12:E12",
+   "B13:E13",
+   "B3:E3",
+   "E13"
+  ],
+  "views": [
+   "rollover-old"
+  ],
+  "used_in": [
+   "New fiscal year: Copy the block: click the link, press Ctrl+C",
+   "New fiscal year: Lock last year: WorkbookStatus Closed",
+   "New fiscal year: The Rollover page: the yellow bar names your next step",
+   "Practice 11: Year end: the whole rollover",
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-old-manifest": {
+  "book": "oldye",
+  "sheet": "Rollover",
+  "zoom": 85,
+  "top": "A34",
+  "hide": null,
+  "ranges": [
+   "B36:E46",
+   "B36:E47",
+   "B45:E45",
+   "B47:E47"
+  ],
+  "views": [
+   "rollover-old-manifest"
+  ],
+  "used_in": [
+   "New fiscal year: See what will travel",
+   "Practice 11: Year end: the whole rollover"
+  ]
+ },
+ "s5-vm-settings-before": {
+  "book": "oldvm",
+  "sheet": "Settings",
+  "zoom": 100,
+  "top": "A28",
+  "hide": null,
+  "ranges": [
+   "A36:C36"
+  ],
+  "views": [
+   "settings-kind"
+  ],
+  "used_in": [
+   "Moving between versions: Set the rollover kind to Version move",
+   "Practice 13: Version move, mid-year"
+  ]
+ },
+ "s5-ye-export": {
+  "book": "oldye",
+  "sheet": "Export",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4:H10"
+  ],
+  "views": [
+   "export"
+  ],
+  "used_in": [
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-outbox-filled": {
+  "book": "oldye",
+  "sheet": "Outbox",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4:G4",
+   "A4:H10"
+  ],
+  "views": [
+   "outbox-filled"
+  ],
+  "used_in": [
+   "New fiscal year: Type rollover paste and reply confirm",
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-old-closed": {
+  "book": "oldye",
+  "sheet": "Rollover",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B14:E14"
+  ],
+  "views": [
+   "rollover-old-closed"
+  ],
+  "used_in": [
+   "New fiscal year: Lock last year: WorkbookStatus Closed",
+   "Practice 11: Year end: the whole rollover"
+  ]
+ },
+ "s5-ye-new-fresh": {
+  "book": "newye",
+  "sheet": "Rollover",
+  "zoom": 75,
+  "top": "A1",
+  "hide": "4:15",
+  "ranges": [
+   "B18:E18",
+   "B3:E3",
+   "E18"
+  ],
+  "views": [
+   "rollover-new-fresh"
+  ],
+  "used_in": [
+   "New fiscal year: A fresh copy of the blank template, and the start line",
+   "Practice 11: Year end: the whole rollover",
+   "Practice 12: If import does not work: the paste route",
+   "Practice 13: Version move, mid-year"
+  ]
+ },
+ "s5-ye-import-empty": {
+  "book": "newye",
+  "sheet": "Import",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4"
+  ],
+  "views": [
+   "import-empty"
+  ],
+  "used_in": [
+   "New fiscal year: Paste at the yellow cell: Ctrl+V",
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-arrival-part": {
+  "book": "newye",
+  "sheet": "Import",
+  "zoom": 100,
+  "top": "AV1",
+  "hide": null,
+  "ranges": [
+   "AV5:AY14"
+  ],
+  "views": [
+   "import-arrival-part"
+  ],
+  "used_in": [
+   "New fiscal year: Stopped part way? Type attach"
+  ]
+ },
+ "s5-ye-import-pasted": {
+  "book": "newye",
+  "sheet": "Import",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4:G4"
+  ],
+  "views": [
+   "import-pasted"
+  ],
+  "used_in": [
+   "New fiscal year: Paste at the yellow cell: Ctrl+V",
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-new-pasted": {
+  "book": "newye",
+  "sheet": "Rollover",
+  "zoom": 75,
+  "top": "A1",
+  "hide": "4:15",
+  "ranges": [
+   "B3:E3"
+  ],
+  "views": [
+   "rollover-new-pasted"
+  ],
+  "used_in": [
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-new-done": {
+  "book": "newye",
+  "sheet": "Rollover",
+  "zoom": 75,
+  "top": "A16",
+  "hide": null,
+  "ranges": [
+   "B18:B20",
+   "B24:E32",
+   "E19"
+  ],
+  "views": [
+   "rollover-new-done"
+  ],
+  "used_in": [
+   "New fiscal year: Type import year end, then read the report",
+   "Practice 11: Year end: the whole rollover",
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-ye-new-today": {
+  "book": "newye",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A32",
+  "hide": null,
+  "ranges": [
+   "B32:M41"
+  ],
+  "views": [
+   "new-today"
+  ],
+  "used_in": [
+   "New fiscal year: Your work is in the new year"
+  ]
+ },
+ "s5-ye-new-settings": {
+  "book": "newye",
+  "sheet": "Settings",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A12:B12",
+   "A24:B32",
+   "A7:B12",
+   "A7:B7"
+  ],
+  "views": [
+   "new-settings"
+  ],
+  "used_in": [
+   "New fiscal year: Your settings arrived, and the year moved on",
+   "Practice 11: Year end: the whole rollover"
+  ]
+ },
+ "s5-ye-wrong-formulas": {
+  "book": "wrong",
+  "sheet": "Rollover",
+  "zoom": 75,
+  "top": "A1",
+  "hide": "4:15",
+  "ranges": [
+   "E18"
+  ],
+  "views": [
+   "rollover-new-formulas"
+  ],
+  "used_in": [
+   "New fiscal year: The wrong turn: copying from the Export sheet",
+   "Practice 12: If import does not work: the paste route"
+  ]
+ },
+ "s5-vm-old-manifest": {
+  "book": "oldvm",
+  "sheet": "Rollover",
+  "zoom": 85,
+  "top": "A34",
+  "hide": null,
+  "ranges": [
+   "B36:E47"
+  ],
+  "views": [
+   "rollover-old-vm-manifest"
+  ],
+  "used_in": [
+   "Practice 13: Version move, mid-year"
+  ]
+ },
+ "s5-vm-settings-kind": {
+  "book": "oldvm",
+  "sheet": "Settings",
+  "zoom": 100,
+  "top": "A28",
+  "hide": null,
+  "ranges": [
+   "A36:C36"
+  ],
+  "views": [
+   "settings-kind-vm"
+  ],
+  "used_in": [
+   "Moving between versions: Set the rollover kind to Version move",
+   "Practice 13: Version move, mid-year"
+  ]
+ },
+ "s5-vm-new-done": {
+  "book": "newvm",
+  "sheet": "Rollover",
+  "zoom": 75,
+  "top": "A16",
+  "hide": null,
+  "ranges": [
+   "B24:E32"
+  ],
+  "views": [
+   "rollover-vm-done"
+  ],
+  "used_in": [
+   "Moving between versions: Type import upgrade, then read the report",
+   "Practice 13: Version move, mid-year"
+  ]
+ },
+ "s5-vm-new-today": {
+  "book": "newvm",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B4:I10",
+   "B4:M10"
+  ],
+  "views": [
+   "vm-today"
+  ],
+  "used_in": [
+   "Moving between versions: The month and the year read the same",
+   "Practice 13: Version move, mid-year"
+  ]
+ },
+ "s5-upd-file": {
+  "book": "updfile",
+  "sheet": "Update",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A2:C4",
+   "A6:C6",
+   "A9:E14",
+   "A9:E9"
+  ],
+  "views": [
+   "upd-file"
+  ],
+  "used_in": [
+   "Applying a text update: In the update file: click the link, press Ctrl+C",
+   "Practice 14: Applying a text update"
+  ]
+ },
+ "s5-upd-before": {
+  "book": "upd",
+  "sheet": "Updates",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4:C4",
+   "A6:C6",
+   "A9"
+  ],
+  "views": [
+   "upd-before"
+  ],
+  "used_in": [
+   "Applying a text update: On the Updates tab: click the yellow cell, press Ctrl+V",
+   "Applying a text update: Read Status",
+   "Practice 14: Applying a text update"
+  ]
+ },
+ "s5-upd-after": {
+  "book": "upd",
+  "sheet": "Updates",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4:C4",
+   "A6:C6",
+   "A7:C7",
+   "A9:E14"
+  ],
+  "views": [
+   "upd-after"
+  ],
+  "used_in": [
+   "Applying a text update: Going back to the built-in text",
+   "Applying a text update: Read Status",
+   "Practice 14: Applying a text update"
+  ]
+ },
+ "s5-upd-bad": {
+  "book": "upd",
+  "sheet": "Updates",
+  "zoom": 80,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "A4:C4",
+   "A6:C6"
+  ],
+  "views": [
+   "upd-bad"
+  ],
+  "used_in": [
+   "Applying a text update: A damaged paste is not used"
+  ]
+ },
+ "s5-upd-today": {
+  "book": "upd",
+  "sheet": "Today",
+  "zoom": 85,
+  "top": "A1",
+  "hide": null,
+  "ranges": [
+   "B18:M19",
+   "B20:M20"
+  ],
+  "views": [
+   "today-upd"
+  ],
+  "used_in": [
+   "Applying a text update: Today shows the text version in force",
+   "Practice 14: Applying a text update"
+  ]
+ }
+}
